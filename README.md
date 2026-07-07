@@ -1,0 +1,1 @@
+Hello, I'm creating these projects to help me reflect and refresh my memory in Python. Every day, I'm challenging myself by creating a new, unique project that expresses a wide range of Python concepts.
