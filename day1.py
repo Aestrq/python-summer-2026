@@ -1,0 +1,7 @@
+print("Hello, Ethan!")
+name = input("What is your name? ")
+age = input("How old are you? ")
+hobby = input("What is your favorite hobby? ")
+print(f"Nice to meet you, {name}!")
+print(f"You are {age} years old and your favorite hobby is {hobby}.")
+print("That's awesome! Keep enjoying your hobby and have a great day!")
